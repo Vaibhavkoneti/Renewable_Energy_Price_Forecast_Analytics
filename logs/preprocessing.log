@@ -1,0 +1,18 @@
+2025-10-29 12:27:37 - data_preprocessing - INFO - Loaded raw data from raw_data\Germany.csv. Shape: (94820, 5)
+2025-10-29 12:27:37 - data_preprocessing - INFO - Starting data preprocessing...
+2025-10-29 12:27:37 - data_preprocessing - INFO - Time range (UTC): 2015-01-01 00:00:00 to 2025-10-27 07:00:00
+2025-10-29 12:27:37 - data_preprocessing - INFO - Expected hours (UTC): 94856, Actual rows: 94820
+2025-10-29 12:27:37 - data_preprocessing - INFO - After cleaning: 0 missing prices, 0 missing local times
+2025-10-29 12:27:38 - data_preprocessing - INFO - Saved cleaned data to cleaned_data\Germany_prices_clean.csv (with UTC index)
+2025-10-29 12:41:50 - data_preprocessing - INFO - Loaded raw data from raw_data\Germany.csv. Shape: (94820, 5)
+2025-10-29 12:41:50 - data_preprocessing - INFO - Loaded data. Shape: (94820, 6)
+2025-10-29 12:41:50 - data_preprocessing - INFO - Expected hours (UTC): 94856 | Actual rows: 94820
+2025-10-29 12:41:50 - data_preprocessing - INFO - Missing prices: 0
+2025-10-29 12:41:50 - data_preprocessing - INFO - Missing local times: 0
+2025-10-29 12:41:51 - data_preprocessing - INFO - Saved cleaned data to cleaned_data\Germany_prices_clean.csv (with UTC index)
+2025-10-29 12:45:55 - data_preprocessing - INFO - Loaded raw data from raw_data\Germany.csv. Shape: (94820, 5)
+2025-10-29 12:45:55 - data_preprocessing - INFO - Loaded data. Shape: (94820, 6)
+2025-10-29 12:45:55 - data_preprocessing - INFO - Expected hours (UTC): 94856 | Actual rows: 94820
+2025-10-29 12:45:55 - data_preprocessing - INFO - Missing prices: 0
+2025-10-29 12:45:55 - data_preprocessing - INFO - Missing local times: 0
+2025-10-29 12:45:56 - data_preprocessing - INFO - Saved cleaned data to cleaned_data\Germany_prices_clean.csv (with UTC index)
